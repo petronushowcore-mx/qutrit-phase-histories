@@ -1,10 +1,10 @@
-# What cannot be learned from 17 pulses
+# What 17 pulses cannot tell you
 
 A mathematical construction, a simulation of the seven-qutrit code and a protocol for the first experiment.
 
 Two control programs contain 80 pulses each. They have the same number and sign of operations about each axis. If you choose a random starting point and read from one to 17 consecutive pulse labels, both programs give the same probabilities for every possible fragment. At length 18 a specific fragment appears that occurs in only one of the programs. And when the qutrit passes through the whole cycle, the first program exactly cancels its operations, while the second leaves a rotation. At a step of 8.1096°, in the ideal model the fraction of incorrect logical X readouts is **0% and 21.14%** respectively. This is a prediction that can be tested on an experimental setup.
 
-- [Open the presentation](Presentation.html). A slider changes the window length and recomputes the frequencies over all 80 starting points directly in the browser. The page works without an internet connection.
+- [Open the presentation](https://petronushowcore-mx.github.io/qutrit-phase-histories/Presentation.html). A slider changes the window length and recomputes the frequencies over all 80 starting points directly in the browser. The page works without an internet connection.
 - [Read the study](Study.md). It contains the proof for an arbitrary length of a run of identical pulses, the physical model, the limitations, the sources and the reproduction procedure.
 - [Download the simulator, data and protocol](pilot.zip). The archive describes state preparation, decoding, a fixed plan for collecting measurements and the calculation of the required number of attempts.
 - [Check the combinatorics separately](verify-ordering.py). Python 3 with the standard library is enough for this.
@@ -13,7 +13,7 @@ Two control programs contain 80 pulses each. They have the same number and sign 
 
 A published mathematical work of NC2.5 gives an example in which the composition of events and the costs coincide, while a permutation changes the final reading. Here we chose two pulse sequences, determined exactly what length of observation is first able to distinguish them, and calculated the response of a specific decoder. The seven-qutrit code and the experimental setup belong to Tirler and colleagues. A laboratory test of the proposed sequences is still to be carried out. [Mathematical basis, Corollary 5.3](https://petronus.eu/blog/identity-does-not-drift/) · [Paper on the experiment](https://arxiv.org/abs/2611.35242)
 
-In the addendum to "Severance Defect and the Binding Functional", equal total costs hide the moment at which a budget is exhausted on a graph. In the qutrit pilot, even a single random window of up to 17 pulses hides the difference between two programs for which the model gives different logical readout results. This is a concrete comparison for a joint experiment. [Addendum to Severance](https://petronus.eu/blog/boundary-recomposition-with-ordered-witnesses/) · [The connection in the presentation](Presentation.html#foundations)
+In the addendum to "Severance Defect and the Binding Functional", equal total costs hide the moment at which a budget is exhausted on a graph. In the qutrit pilot, even a single random window of up to 17 pulses hides the difference between two programs for which the model gives different logical readout results. This is a concrete comparison for a joint experiment. [Addendum to Severance](https://petronus.eu/blog/boundary-recomposition-with-ordered-witnesses/) · [The connection in the presentation](https://petronushowcore-mx.github.io/qutrit-phase-histories/Presentation.html#foundations)
 
 ## Which experiment to start with
 

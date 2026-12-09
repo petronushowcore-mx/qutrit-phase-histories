@@ -2,7 +2,7 @@
 
 Maksim Barziankou · Navigational Cybernetics 2.5
 
-[Interactive demonstration](index.html) · [Full study](Study.md) · [Reproduction archive](pilot.zip) · [Citation](CITATION.cff)
+[Interactive demonstration](https://petronushowcore-mx.github.io/qutrit-phase-histories/) · [Full study](Study.md) · [Reproduction archive](pilot.zip) · [Citation](CITATION.cff)
 
 ## Result
 
