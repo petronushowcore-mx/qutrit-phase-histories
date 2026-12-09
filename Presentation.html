@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>What 17 pulses cannot tell you · PETRONUS</title>
+<style>
+:root{--ink:#172832;--dim:#465963;--line:#cbd2d1;--paper:#f8f6ef;--teal:#08665c;--berry:#8f3659;--serif:"Hedvig Letters Serif",Georgia,serif;--sans:"Atkinson Hyperlegible Next","Segoe UI",sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.53 var(--sans)}main,header,footer{max-width:1090px;margin:auto;padding:0 40px}header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:22px;padding-bottom:20px;border-bottom:1px solid var(--ink)}header strong{letter-spacing:.13em;font-size:.81rem}nav{display:flex;flex-wrap:wrap;gap:18px}a{color:var(--teal);text-underline-offset:.18em}header a{font-size:.87rem}h1,h2,h3,p,figure{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.04}h1{font-size:clamp(3.1rem,7.2vw,6.6rem);max-width:13ch;letter-spacing:-.055em}h2{font-size:clamp(2rem,4.2vw,3.8rem);letter-spacing:-.04em}h3{font-size:1.45rem;letter-spacing:-.02em}p+p{margin-top:.7em}.hero{padding:55px 0 42px}.hero p{margin-top:24px;max-width:800px;font-size:clamp(1.09rem,2vw,1.35rem)}section{border-top:1px solid var(--line);padding:36px 0}.lead{max-width:765px;margin:17px 0 26px}.eyebrow{display:block;color:var(--teal);font-size:.79rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;margin-bottom:12px}.duo{display:grid;grid-template-columns:1fr 1fr;gap:30px}.chart{border-top:3px solid var(--ink);padding-top:17px}.chart h3{margin-bottom:10px}.chart>p{font-size:.94rem;color:var(--dim);min-height:3em}.bar{display:grid;grid-template-columns:92px 1fr 64px;align-items:center;gap:8px;margin:12px 0;font-size:.9rem}.bar i{display:block;height:14px;background:#dfe3dd}.bar b{display:block;height:100%;width:var(--w);background:var(--teal)}.bar.alt b{background:var(--berry)}.bar output{text-align:right;font-weight:650;font-variant-numeric:tabular-nums}.tick{color:var(--dim);font-size:.78rem;text-align:right}.call{font-size:.97rem;color:var(--dim);margin-top:18px}.figure{padding:24px;background:#efece2;border:1px solid var(--line)}.schedule{display:grid;grid-template-columns:28px repeat(10,minmax(0,1fr));gap:3px;align-items:center;margin-top:5px}.schedule b,.schedule span{text-align:center}.schedule span{padding:6px 0;font:600 .85rem/1.3 var(--sans);border-radius:1px}.p0{color:#fff;background:#12675e}.p1{color:#134e49;background:#cbe1d8}.p2{color:#fff;background:#8b3657}.p3{color:#653146;background:#efd1d9}.legend{margin-top:12px;color:var(--dim);font-size:.88rem}.control{margin-top:22px;border-top:1px solid var(--line);padding-top:18px;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:16px}input{width:100%;accent-color:var(--teal)}button{background:white;border:1px solid #6f837f;border-radius:4px;padding:7px 12px;color:var(--ink);font:inherit;font-size:.86rem;cursor:pointer}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #20549b;outline-offset:3px}.live{margin-top:14px;min-height:3.1em;font-size:1rem}.live strong{display:block}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:24px}.grid3 article{border-top:2px solid var(--teal);padding-top:15px}.grid3 p{margin-top:10px;font-size:.96rem}.note{margin-top:26px;padding:16px 20px;border-left:3px solid var(--berry);background:#f0e8e7}.sources{font-size:.9rem}.sources a{overflow-wrap:anywhere}footer{border-top:1px solid var(--line);padding-top:18px;padding-bottom:32px;color:var(--dim);font-size:.84rem}code{font-size:.92em;overflow-wrap:anywhere}
+@media(max-width:700px){main,header,footer{padding-left:20px;padding-right:20px}header{align-items:flex-start}nav{gap:7px 12px;justify-content:flex-end}.hero{padding:34px 0}.duo,.grid3{grid-template-columns:1fr;gap:22px}.chart>p{min-height:0}.figure{padding:15px}.schedule{grid-template-columns:18px repeat(10,minmax(0,1fr));gap:2px}.schedule span{font-size:.72rem}.control{grid-template-columns:1fr auto}.control input{grid-row:2;grid-column:1/-1}.live{min-height:4.7em}}
+@media print{body{font-size:10pt;background:white}main,header,footer{padding-left:0;padding-right:0}nav,.control{display:none}.hero,section{padding:18px 0}.hero h1{font-size:44pt}.duo,.grid3{display:grid}.figure,.chart,.grid3 article{break-inside:avoid}.figure,.bar,.schedule{-webkit-print-color-adjust:exact;print-color-adjust:exact}.hero p{font-size:13pt}h2{font-size:24pt}a{color:inherit}}
+</style>
+</head>
+<body>
+<header><strong>PETRONUS</strong><nav aria-label="Study"><a href="#ordering">Explore the sequences</a><a href="Study.md">Read the paper</a><a href="pilot.zip" download>Get the simulator</a></nav></header>
+<main>
+<div class="hero"><span class="eyebrow">Seven-qutrit error correction · Research brief</span>
+<h1>What 17 pulses cannot tell you</h1>
+<p>Pick a random starting point in either of two 80-pulse programs and inspect the next 17 instructions. Their distributions agree exactly. Run the entire program, then read the encoded qutrit: one sequence cancels, while the other can leave a measurable error in the model.</p></div>
+<section id="ordering"><h2>Find the first difference</h2>
+<p class="lead">Each tile stands for eight identical phase instructions. A and B apply a shift in two different bases. Both programs spend exactly as long on each signed instruction. The experiment below counts all 80 possible starting points, wrapping around the end of the sequence.</p>
+<figure class="figure"><div class="schedule" aria-label="Sequence P: 0020131011"><b>P</b><span class="p0">A+</span><span class="p0">A+</span><span class="p2">B+</span><span class="p0">A+</span><span class="p1">A−</span><span class="p3">B−</span><span class="p1">A−</span><span class="p0">A+</span><span class="p1">A−</span><span class="p1">A−</span></div>
+<div class="schedule" aria-label="Sequence Q: 0020110131"><b>Q</b><span class="p0">A+</span><span class="p0">A+</span><span class="p2">B+</span><span class="p0">A+</span><span class="p1">A−</span><span class="p1">A−</span><span class="p0">A+</span><span class="p1">A−</span><span class="p3">B−</span><span class="p1">A−</span></div>
+<div class="control"><label for="width">Window length <b id="k">17</b></label><input id="width" type="range" min="1" max="80" value="17"><button id="boundary" type="button">Compare at 18</button></div>
+<div class="live" aria-live="polite"><strong id="verdict">At 17 pulses the two distributions coincide.</strong><span id="counts"></span></div>
+<figcaption class="legend">This counts individual windows. Recording several windows from the same run can reveal their relative position. The result also assumes the observer does not know the starting index.</figcaption></figure></section>
+<section><h2>What the decoder sees</h2>
+<p class="lead">Both comparisons use seven data qutrits, an ideal logical plus state, and the same terminal logical X readout. A mismatch means the decoded outcome differs from the intended one. The bars use one scale from 0 to 25%.</p>
+<div class="duo"><article class="chart"><h3>Can timing matter?</h3><p>Ten phase shifts at 4.4392° per interval on all seven ions. The ideal calculation averages over fresh independent signs or holds one sign. The laboratory pilot uses a fixed bank of phase words.</p>
+<div class="bar"><span>Fresh sign</span><i><b style="--w:3.912%"></b></i><output>0.978%</output></div><div class="bar alt"><span>Held sign</span><i><b style="--w:90.784%"></b></i><output>22.696%</output></div>
+</article><article class="chart"><h3>Can order alone matter?</h3><p>Eighty operations at 8.1096° per shift. The single-window distributions and signed totals match as described above.</p>
+<div class="bar"><span>Sequence P</span><i><b style="--w:0%"></b></i><output>0%</output></div><div class="bar alt"><span>Sequence Q</span><i><b style="--w:84.568%"></b></i><output>21.142%</output></div>
+</article></div>
+<p class="call">The exact cancellation in P comes from adjacent inverse operations after reducing the word. Q retains a commutator of the two basis-dependent operations. At the smaller angle of 4.4392°, its predicted mismatch is 0.6113%. All percentages in this figure are simulated.</p></section>
+<section><h2>A first laboratory decision</h2>
+<div class="grid3"><article><h3>Calibrate one ion</h3><p>Interleave positive, negative, balanced and compensated shifts. Keep the final phase reference fixed. Measure contrast and leakage. For an 80-pulse test, include a balanced sequence of the same duration to expose imperfect inverse pulses.</p></article>
+<article><h3>Budget the attempts</h3><p>Suppose each arm accepts 20.6% of preparations, with 0.003 local Pauli fault probability per ion per interval and 5% symmetric readout error. The ten-interval test then has 11.8% power at 256 attempts and 82.7% at 2,560. The acceptance figure comes from a different state preparation.</p></article>
+<article><h3>Check all seven ions and the decoder</h3><p>Under the intended simultaneous exposure, measure phase delivery on each ion. Check both bases and their inverse pulses for the ordering test. Match timing and pulse overhead, then calibrate known logical outputs and leakage under both pulse histories. Record each arm and cyclic offset.</p></article></div>
+<p class="note"><strong>Decision.</strong> Start with the one-ion test. For the 80-slot ordering comparison, set the target contrast and its uncertainty from separate calibration before collecting the main data. Compare the observed contrast with that target only after checking seven-site delivery and bounding history-dependent readout errors. The contrast between decoded outcomes can still be reported while those controls are incomplete.</p></section>
+<section id="foundations"><h2>Where the work comes from</h2><p class="lead">An earlier NC2.5 result constructs two histories with the same event inventory and costs but different final readings of a fixed witness. We brought that question to an encoded qutrit and chose a physical observable: the probability of a decoded mismatch. The construction gives executable pulse programs and a sharp limit on what short pulse records reveal.</p>
+<p class="lead">The <a href="https://petronus.eu/blog/boundary-recomposition-with-ordered-witnesses/">addendum to <em>Severance Defect and the Binding Functional</em></a> gives a related graph example. Totals conceal where the budget runs out, while the ordered trace retains the crossing. In this pilot, even one random window of up to 17 pulses leaves the two schedules indistinguishable. A lab can run both schedules with matched timing and compare the decoded logical X outcomes.</p>
+<p class="lead">A laboratory can test the imposed schedules directly. To connect them to naturally occurring drift, the most useful data would be phase correlations at several time delays and across several ions. Those measurements determine which noise histories are plausible on that device.</p>
+<p class="sources">The structural result is in <a href="https://petronus.eu/blog/identity-does-not-drift/">Barziankou, §5.3</a>. The encoded trapped-ion system and decoding rule are described by <a href="https://arxiv.org/abs/2611.35242">Tirler et al.</a> The multilevel trapped-ion platform is described by <a href="https://doi.org/10.1038/s41567-022-01658-0">Ringbauer et al.</a> The device-level outcome of the proposed comparison remains an experimental question.</p></section>
+</main><footer>Maksim Barziankou · Navigational Cybernetics 2.5 · 2 December 2026 · <a href="verify-ordering.py" download>Exact window calculation</a></footer>
+<script>
+"use strict";
+const rows = [...document.querySelectorAll(".schedule")].map(row => [...row.querySelectorAll("span")].map(tile => tile.className.slice(1).repeat(8)).join(""));
+const slider = document.getElementById("width");
+const witness = "2" + "0".repeat(8) + "1".repeat(8) + "3";
+function histogram(word, width) {
+  const counts = new Map(), doubled = word + word;
+  for (let i=0; i<word.length; i++) {
+    const key=doubled.slice(i, i+width);
+    counts.set(key, (counts.get(key) || 0) + 1);
+  }
+  return counts;
+}
+function redraw() {
+  const width = Number(slider.value), [p,q] = rows.map(row => histogram(row,width));
+  const all = new Set([...p.keys(), ...q.keys()]);
+  let different=0, sum=0;
+  for (const word of all) {
+    const delta = Math.abs((p.get(word)||0) - (q.get(word)||0));
+    if (delta) different++;
+    sum+=delta;
+  }
+  document.getElementById("k").textContent=width;
+  document.getElementById("verdict").textContent="Window of "+width+(width===1?" pulse":" pulses")+(different?" distinguishes the programs.":" has identical distributions.");
+  const witnessText = width === witness.length
+    ? `B+, eight A+, eight A−, B− has ${p.get(witness) ?? 0} occurrences in P and ${q.get(witness) ?? 0} in Q. `
+    : "";
+  document.getElementById("counts").textContent=witnessText+different+" window patterns differ in frequency. Total variation distance: "+(sum/160).toLocaleString("en-US",{maximumFractionDigits:4})+".";
+}
+slider.addEventListener("input",redraw);
+document.getElementById("boundary").addEventListener("click",()=>{slider.value=18;redraw();});
+redraw();
+</script></body></html>

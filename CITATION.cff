@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this pilot or its reproduction code, please cite the study below."
+title: "Phase histories with identical 17-slot statistics and distinct logical qutrit readouts"
+type: software
+authors:
+  - family-names: Barziankou
+    given-names: Maksim
+repository-code: "https://github.com/petronushowcore-mx/qutrit-phase-histories"
+preferred-citation:
+  type: report
+  title: "Phase histories with identical 17-slot statistics and distinct logical qutrit readouts"
+  authors:
+    - family-names: Barziankou
+      given-names: Maksim
+  year: 2026
+  url: "https://github.com/petronushowcore-mx/qutrit-phase-histories/blob/main/Study.md"
